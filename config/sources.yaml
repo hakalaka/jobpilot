@@ -98,9 +98,6 @@ boards:
 - source: lever
   token: nium
   company: Nium
-- source: lever
-  token: veeva
-  company: Veeva Systems
 - source: greenhouse
   token: zocdoc
   company: Zocdoc
